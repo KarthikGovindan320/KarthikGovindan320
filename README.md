@@ -89,7 +89,7 @@ Every flagship below is deployed on **Google Cloud Run** — click any screensho
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/KarthikGovindan320/peoplepay360">
-        <img src="assets/peoplepay360.jpg" alt="PeoplePay360 HR and payroll dashboard" width="100%" />
+        <img src="assets/peoplepay360.gif" alt="PeoplePay360 HR and payroll dashboard walkthrough" width="100%" />
       </a>
       <br/><br/>
       <strong>PeoplePay360</strong><br/>
