@@ -6,143 +6,152 @@
 
 <p align="center">
   <a href="https://portfolio-639026421453.asia-south1.run.app/"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-2338E6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" /></a>
+  <a href="https://personal-blog-639026421453.us-central1.run.app/"><img src="https://img.shields.io/badge/PERSONAL_JOURNAL-1F5C4E?style=for-the-badge&logo=bookstack&logoColor=white" alt="Personal Journal" /></a>
   <a href="https://www.linkedin.com/in/karthik-govindan-venugopalan-956686364/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/KarthikGovindan320?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-111827?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-  <a href="#-live-flagship-products"><img src="https://img.shields.io/badge/6_LIVE_DEMOS-10B981?style=for-the-badge&logo=googlecloud&logoColor=white" alt="6 Live Demos" /></a>
 </p>
 
 <p align="center">
   <img src="assets/highlights.svg" alt="Engineering highlights" width="100%" />
 </p>
 
----
+<br/>
 
-## ⚡ Live Flagship Products
+<img src="assets/sec-flagship.svg" width="100%" alt="Live Flagship Products" />
 
-Every flagship below is deployed on **Google Cloud Run** — click any screenshot or badge to try it live right now.
+<br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://civicresolve-639026421453.asia-south1.run.app/">
-        <img src="assets/civicresolve.gif" alt="CivicResolve public tracking dashboard walkthrough" width="100%" />
-      </a>
-      <br/><br/>
-      <strong>CivicResolve</strong><br/>
-      <sub>Multimodal civic issue tracking — report by photo, voice, or Tamil/Hindi text; Gemini triages, merges duplicates, translates, and verifies before/after fix photos. <b>368 automated tests.</b></sub>
-      <br/><br/>
-      <a href="https://civicresolve-639026421453.asia-south1.run.app/"><img src="https://img.shields.io/badge/●_LIVE_DEMO-10B981?style=flat-square" alt="Live Demo"/></a>
-      <a href="https://github.com/KarthikGovindan320/civicresolve"><img src="https://img.shields.io/badge/CODE-181717?style=flat-square&logo=github" alt="Code"/></a>
-      <img src="https://img.shields.io/badge/Next.js_·_Gemini_·_Firestore-2338E6?style=flat-square" alt="Stack"/>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://nexus-os-639026421453.asia-south1.run.app/">
-        <img src="assets/nexusos.gif" alt="NexusOS collaborative workspace walkthrough" width="100%" />
-      </a>
-      <br/><br/>
-      <strong>NexusOS</strong><br/>
-      <sub>Local-first collaborative workspace unifying TipTap docs, Kanban boards, a force-directed knowledge graph, visual workflows, whiteboards, meetings, AI agents, and a Manifest V3 extension.</sub>
-      <br/><br/>
-      <a href="https://nexus-os-639026421453.asia-south1.run.app/"><img src="https://img.shields.io/badge/●_LIVE_DEMO-10B981?style=flat-square" alt="Live Demo"/></a>
-      <a href="https://github.com/KarthikGovindan320/nexus-os"><img src="https://img.shields.io/badge/CODE-181717?style=flat-square&logo=github" alt="Code"/></a>
-      <img src="https://img.shields.io/badge/Go_·_Next.js_·_PostgreSQL-7C3AED?style=flat-square" alt="Stack"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://yomu-639026421453.asia-south1.run.app/">
-        <img src="assets/yomu.gif?v=2" alt="Yomu adaptive Japanese reading tutor demo" width="100%" />
-      </a>
-      <br/><br/>
-      <strong>Yomu</strong><br/>
-      <sub>Zero-egress browser webcam eye-tracking Japanese tutor — local MediaPipe FaceMesh + ridge regression, Kuromoji &amp; ~44,750 JMdict entries, and a half-life memory model. <b>142 tests.</b></sub>
-      <br/><br/>
-      <a href="https://yomu-639026421453.asia-south1.run.app/"><img src="https://img.shields.io/badge/●_LIVE_DEMO-10B981?style=flat-square" alt="Live Demo"/></a>
-      <a href="https://github.com/KarthikGovindan320/yomu"><img src="https://img.shields.io/badge/CODE-181717?style=flat-square&logo=github" alt="Code"/></a>
-      <img src="https://img.shields.io/badge/Next.js_·_MediaPipe_·_SQLite-D97706?style=flat-square" alt="Stack"/>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://pixel-paws-639026421453.asia-south1.run.app/">
-        <img src="assets/pixel-paws.gif?v=2" alt="Pixel Paws: Tiny Isles pixel-art island gameplay" width="100%" />
-      </a>
-      <br/><br/>
-      <strong>Pixel Paws: Tiny Isles</strong><br/>
-      <sub>Zero-dependency pixel-art browser pet island with shareable async Island &amp; Gift Codes, an 8-chapter campaign, chiptune audio, and a hand-written first-person 3D WebGL ocean dive.</sub>
-      <br/><br/>
-      <a href="https://pixel-paws-639026421453.asia-south1.run.app/"><img src="https://img.shields.io/badge/●_PLAY_LIVE-10B981?style=flat-square" alt="Play Live"/></a>
-      <a href="https://github.com/KarthikGovindan320/pixel-paws"><img src="https://img.shields.io/badge/CODE-181717?style=flat-square&logo=github" alt="Code"/></a>
-      <img src="https://img.shields.io/badge/Vanilla_JS_·_WebGL_·_PWA-EC4899?style=flat-square" alt="Stack"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://assetflow-pyfilhld4a-uc.a.run.app/">
-        <img src="assets/assetflow.gif" alt="AssetFlow dashboard walkthrough" width="100%" />
-      </a>
-      <br/><br/>
-      <strong>AssetFlow</strong><br/>
-      <sub>Organisational asset tracking, allocations, transfer approvals, resource bookings, and audit cycles where double-assignment is refused by PostgreSQL constraints.</sub>
-      <br/><br/>
-      <a href="https://assetflow-pyfilhld4a-uc.a.run.app/"><img src="https://img.shields.io/badge/●_LIVE_DEMO-10B981?style=flat-square" alt="Live Demo"/></a>
-      <a href="https://github.com/KarthikGovindan320/AssetFlow"><img src="https://img.shields.io/badge/CODE-181717?style=flat-square&logo=github" alt="Code"/></a>
-      <img src="https://img.shields.io/badge/React_·_Express_·_Prisma-0284C7?style=flat-square" alt="Stack"/>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/KarthikGovindan320/peoplepay360">
-        <img src="assets/peoplepay360.gif" alt="PeoplePay360 HR and payroll dashboard walkthrough" width="100%" />
-      </a>
-      <br/><br/>
-      <strong>PeoplePay360</strong><br/>
-      <sub>HR and payroll platform where PostgreSQL constraints make overlapping contracts or leave impossible and freeze payruns once disbursed across 350+ seeded employees.</sub>
-      <br/><br/>
-      <a href="https://github.com/KarthikGovindan320/peoplepay360"><img src="https://img.shields.io/badge/CODE-181717?style=flat-square&logo=github" alt="Code"/></a>
-      <img src="https://img.shields.io/badge/TypeScript_·_PostgreSQL_·_React-4F46E5?style=flat-square" alt="Stack"/>
-    </td>
-  </tr>
-</table>
+<a href="https://civicresolve-639026421453.asia-south1.run.app/"><img align="right" width="56%" src="assets/civicresolve.gif" alt="CivicResolve public tracking dashboard" /></a>
 
----
+### CivicResolve
+> *Report a pothole in Tamil — it reaches the right department and stays open until the fix is proven.*
 
-## 🧠 Systems, Machine Learning & Computer Vision
+One multimodal Gemini call triages text, photo, or voice reports, merges nearby duplicates, translates Tamil/Hindi, and refuses to close a ticket until an after-photo verifies the repair. Backed by **368 automated tests**.
+
+`Next.js` · `Gemini` · `Firestore` · `Cloud Run`
+
+<a href="https://civicresolve-639026421453.asia-south1.run.app/"><img src="https://img.shields.io/badge/●_TRY_LIVE-10B981?style=for-the-badge" alt="Live Demo" /></a>
+<a href="https://github.com/KarthikGovindan320/civicresolve"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github" alt="Code" /></a>
+
+<br clear="both"/>
+<br/><hr/><br/>
+
+<a href="https://nexus-os-639026421453.asia-south1.run.app/"><img align="left" width="56%" src="assets/nexusos.gif" alt="NexusOS collaborative workspace" /></a>
+
+### NexusOS
+> *Docs, Kanban, knowledge graph, visual workflows, meetings &amp; AI agents in one local-first workspace.*
+
+TipTap pages, drag-and-drop task boards, a force-directed knowledge graph, whiteboards, and meeting transcription backed by a **Go 1.25** API, PostgreSQL, Redis, MinIO, and a Manifest V3 Chrome extension.
+
+`Go 1.25` · `Next.js` · `PostgreSQL` · `WebSockets`
+
+<a href="https://nexus-os-639026421453.asia-south1.run.app/"><img src="https://img.shields.io/badge/●_TRY_LIVE-10B981?style=for-the-badge" alt="Live Demo" /></a>
+<a href="https://github.com/KarthikGovindan320/nexus-os"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github" alt="Code" /></a>
+
+<br clear="both"/>
+<br/><hr/><br/>
+
+<a href="https://yomu-639026421453.asia-south1.run.app/"><img align="right" width="56%" src="assets/yomu.gif?v=2" alt="Yomu adaptive Japanese reading tutor" /></a>
+
+### Yomu
+> *Reading that teaches itself — hesitate on a Japanese kanji and its reading and meaning appear on the spot.*
+
+Zero-egress browser webcam gaze tracker (local MediaPipe FaceMesh + ridge regression + 1€ smoothing), Kuromoji morphological analysis, ~44,750 JMdict entries, and a half-life forgetting-curve memory model. **142 automated tests.**
+
+`Next.js` · `MediaPipe` · `Prisma` · `SQLite`
+
+<a href="https://yomu-639026421453.asia-south1.run.app/"><img src="https://img.shields.io/badge/●_TRY_LIVE-10B981?style=for-the-badge" alt="Live Demo" /></a>
+<a href="https://github.com/KarthikGovindan320/yomu"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github" alt="Code" /></a>
+
+<br clear="both"/>
+<br/><hr/><br/>
+
+<a href="https://pixel-paws-639026421453.asia-south1.run.app/"><img align="left" width="56%" src="assets/pixel-paws.gif?v=2" alt="Pixel Paws: Tiny Isles gameplay" /></a>
+
+### Pixel Paws: Tiny Isles
+> *Zero-dependency pixel-art pet island — with shareable Island Codes and a first-person 3D WebGL ocean.*
+
+Every sprite, chiptune loop, and seafloor shader is synthesized directly in plain JavaScript with zero build step. Visit neighbour isles, trade Gift Codes, or set sail into a hand-written WebGL1 3D ocean.
+
+`Vanilla JS` · `Canvas` · `WebGL1` · `PWA`
+
+<a href="https://pixel-paws-639026421453.asia-south1.run.app/"><img src="https://img.shields.io/badge/●_PLAY_LIVE-10B981?style=for-the-badge" alt="Play Live" /></a>
+<a href="https://github.com/KarthikGovindan320/pixel-paws"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github" alt="Code" /></a>
+
+<br clear="both"/>
+<br/><hr/><br/>
+
+<a href="https://assetflow-pyfilhld4a-uc.a.run.app/"><img align="right" width="56%" src="assets/assetflow.gif" alt="AssetFlow dashboard walkthrough" /></a>
+
+### AssetFlow
+> *Who has the projector? Every laptop, key, and room tracked from purchase to disposal.*
+
+Organisational asset tracking, allocations, transfer approvals, resource bookings, and audit cycles where double-assignment is refused directly by PostgreSQL constraints, not just the UI.
+
+`React` · `Express` · `Prisma` · `PostgreSQL`
+
+<a href="https://assetflow-pyfilhld4a-uc.a.run.app/"><img src="https://img.shields.io/badge/●_TRY_LIVE-10B981?style=for-the-badge" alt="Live Demo" /></a>
+<a href="https://github.com/KarthikGovindan320/AssetFlow"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github" alt="Code" /></a>
+
+<br clear="both"/>
+<br/><hr/><br/>
+
+<a href="https://github.com/KarthikGovindan320/peoplepay360"><img align="left" width="56%" src="assets/peoplepay360.gif" alt="PeoplePay360 HR and payroll walkthrough" /></a>
+
+### PeoplePay360
+> *HR and payroll where the database itself refuses to get pay wrong.*
+
+Contracts, attendance, time off, a salary rules engine, payruns, and PDF payslips across 350+ seeded employees — PostgreSQL constraints make overlapping contracts or leave impossible and freeze payruns once disbursed.
+
+`TypeScript` · `PostgreSQL` · `React` · `Node.js`
+
+<a href="https://github.com/KarthikGovindan320/peoplepay360"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github" alt="Code" /></a>
+
+<br clear="both"/>
+<br/><br/>
+
+<img src="assets/sec-systems.svg" width="100%" alt="Systems, ML and Vision" />
+
+<br/>
 
 | Project | What it builds | Stack | Links |
 |---|---|---|---|
-| **Smart Parking** | Live Coimbatore car-park availability with transactional bay reservation, ledger wallet, no-show release & HMAC-signed QR check-in | `TypeScript` · `Node 24` · `SQLite` · `Leaflet` | [● Live](https://smart-parking-639026421453.asia-south1.run.app) · [Code](https://github.com/KarthikGovindan320/Parking-Availability-Map) |
+| **Smart Parking** | Live Coimbatore car-park availability with transactional bay reservation, ledger wallet, no-show release &amp; HMAC-signed QR check-in | `TypeScript` · `Node 24` · `SQLite` · `Leaflet` | [● Live](https://smart-parking-639026421453.asia-south1.run.app) · [Code](https://github.com/KarthikGovindan320/Parking-Availability-Map) |
 | **Tonnetz** | Polyphonic piano chord transcription from full band mixes (HTDemucs → note transcription → key-aware Transformer + CRF Viterbi, 47 tests) | `PyTorch` · `Demucs` · `librosa` | [Code](https://github.com/KarthikGovindan320/tonnetz) |
 | **SurgiTrack** | Real-time 6-DOF ArUco fiducial pose tracking with Kalman filtering for surgical sterile-field monitoring | `C++` · `OpenCV` · `CMake` | [Code](https://github.com/KarthikGovindan320/SurgiTrack) |
 | **Degraded Frame Retrieval** | Text-to-image search over motion-blurred camera frames weighting each crop by learned reliability before aggregation | `PyTorch` · `CLIP` · `SigLIP` | [Code](https://github.com/KarthikGovindan320/degraded-frame-retrieval) |
 | **XBow** | Optical target tracking and predictive aim control bridging OpenCV vision with an ESP32 actuator rig | `Python` · `OpenCV` · `ESP32` | [Code](https://github.com/KarthikGovindan320/xbow) |
-| **Circuit-Solving NN** & **Sudoku Solver** | Neural nodal voltage predictor verified against exact nodal analysis · MRV constraint-propagation solver ("world's hardest" in 0.3 s) | `PyTorch` · `Python` | [Circuit NN](https://github.com/KarthikGovindan320/Circuit-solving-NN) · [Sudoku](https://github.com/KarthikGovindan320/Sudoku-solver) |
+| **Circuit-Solving NN** &amp; **Sudoku Solver** | Neural nodal voltage predictor verified against exact nodal analysis · MRV constraint-propagation solver ("world's hardest" in 0.3 s) | `PyTorch` · `Python` | [Circuit NN](https://github.com/KarthikGovindan320/Circuit-solving-NN) · [Sudoku](https://github.com/KarthikGovindan320/Sudoku-solver) |
 
----
+<br/>
 
-## 🚀 Other Than Software
+<img src="assets/sec-other.svg" width="100%" alt="Other Than Software" />
 
-Hobbies and pursuits outside pure software engineering—hardware, rocketry, and personal writing.
+<br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/rocketry.gif" alt="OpenRocket schematic, 2-axis TVC gimbal CAD animation, and KiCad flight computer PCB" width="100%" />
-      <br/><br/>
-      <strong>Model Rocketry &amp; TVC</strong><br/>
-      <sub>OpenRocket airframe &amp; staging simulations, a parametric 2-axis Cardan thrust vector control (TVC) gimbal mount animated directly from CadQuery CAD, and a custom ESP32-S3 KiCad flight computer PCB.</sub>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/OpenRocket_·_CadQuery_·_KiCad-C45335?style=flat-square" alt="Rocketry"/>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://personal-blog-639026421453.us-central1.run.app/">
-        <img src="assets/journal.gif" alt="Personal Journal walkthrough" width="100%" />
-      </a>
-      <br/><br/>
-      <strong>Personal Journal</strong><br/>
-      <sub>A quiet, read-only wall of personal essays and philosophy notes set on digital paper—starting with <em>The Only Thing We Own</em>.</sub>
-      <br/><br/>
-      <a href="https://personal-blog-639026421453.us-central1.run.app/"><img src="https://img.shields.io/badge/●_READ_JOURNAL-10B981?style=flat-square" alt="Read Journal"/></a>
-      <img src="https://img.shields.io/badge/Essays_·_Notes-1F5C4E?style=flat-square" alt="Essays"/>
-    </td>
-  </tr>
-</table>
+<img align="left" width="58%" src="assets/rocketry.gif" alt="OpenRocket schematic, CadQuery TVC gimbal CAD animation, and KiCad PCB" />
+
+### Model Rocketry &amp; TVC
+> *Aerodynamics, 2-axis thrust vector control gimbals, and custom flight avionics — from simulation to 1:1 CAD.*
+
+Multi-stage OpenRocket stability studies, a parametric 2-axis Cardan TVC gimbal mount modeled and animated directly from **CadQuery &amp; FreeCAD**, and a routed ESP32-S3 flight computer PCB in **KiCad**.
+
+`OpenRocket` · `CadQuery` · `FreeCAD` · `KiCad`
+
+<br clear="both"/>
+<br/><hr/><br/>
+
+<a href="https://personal-blog-639026421453.us-central1.run.app/"><img align="right" width="56%" src="assets/journal.gif" alt="Personal Journal walkthrough" /></a>
+
+### Personal Journal
+> *A quiet, read-only wall of personal essays and philosophy notes set on digital cotton paper.*
+
+No feeds, no algorithms — just long-form reflections and reading notes, kicked off with *The Only Thing We Own* on Seneca's first letter to Lucilius.
+
+<a href="https://personal-blog-639026421453.us-central1.run.app/"><img src="https://img.shields.io/badge/●_READ_JOURNAL-1F5C4E?style=for-the-badge" alt="Read Journal" /></a>
+
+<br clear="both"/>
+<br/>
 
 ---
 
