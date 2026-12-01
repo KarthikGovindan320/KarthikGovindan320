@@ -116,6 +116,37 @@ Every flagship below is deployed on **Google Cloud Run** — click any screensho
 
 ---
 
+## 🚀 Other Than Software
+
+Hobbies and pursuits outside pure software engineering—hardware, rocketry, and personal writing.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/rocketry-openrocket.png" alt="OpenRocket rocket schematic" width="49%" />
+      <img src="assets/rocketry-gimbal.png" alt="TVC gimbal mount CAD model" width="49%" />
+      <br/><br/>
+      <strong>Model Rocketry &amp; TVC</strong><br/>
+      <sub>OpenRocket airframe &amp; staging simulations, a parametric 2-axis thrust vector control (TVC) gimbal mount in FreeCAD, and a custom KiCad flight computer PCB.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/OpenRocket_·_FreeCAD_·_KiCad-C45335?style=flat-square" alt="Rocketry"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://personal-blog-639026421453.us-central1.run.app/">
+        <img src="assets/journal.png" alt="Personal Journal" width="100%" />
+      </a>
+      <br/><br/>
+      <strong>Personal Journal</strong><br/>
+      <sub>A quiet, read-only wall of personal essays and philosophy notes set on digital paper—starting with <em>The Only Thing We Own</em>.</sub>
+      <br/><br/>
+      <a href="https://personal-blog-639026421453.us-central1.run.app/"><img src="https://img.shields.io/badge/●_READ_JOURNAL-10B981?style=flat-square" alt="Read Journal"/></a>
+      <img src="https://img.shields.io/badge/Essays_·_Notes-1F5C4E?style=flat-square" alt="Essays"/>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🛠️ Tech Stack
 
 <p align="center">
