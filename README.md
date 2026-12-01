@@ -25,7 +25,7 @@ Every flagship below is deployed on **Google Cloud Run** — click any screensho
   <tr>
     <td width="50%" valign="top">
       <a href="https://civicresolve-639026421453.asia-south1.run.app/">
-        <img src="assets/civicresolve.jpg" alt="CivicResolve public tracking dashboard" width="100%" />
+        <img src="assets/civicresolve.gif" alt="CivicResolve public tracking dashboard walkthrough" width="100%" />
       </a>
       <br/><br/>
       <strong>CivicResolve</strong><br/>
@@ -37,7 +37,7 @@ Every flagship below is deployed on **Google Cloud Run** — click any screensho
     </td>
     <td width="50%" valign="top">
       <a href="https://nexus-os-639026421453.asia-south1.run.app/">
-        <img src="assets/nexusos.jpg" alt="NexusOS collaborative workspace" width="100%" />
+        <img src="assets/nexusos.gif" alt="NexusOS collaborative workspace walkthrough" width="100%" />
       </a>
       <br/><br/>
       <strong>NexusOS</strong><br/>
@@ -51,7 +51,7 @@ Every flagship below is deployed on **Google Cloud Run** — click any screensho
   <tr>
     <td width="50%" valign="top">
       <a href="https://yomu-639026421453.asia-south1.run.app/">
-        <img src="assets/yomu.jpg" alt="Yomu adaptive Japanese reading tutor" width="100%" />
+        <img src="assets/yomu.gif" alt="Yomu adaptive Japanese reading tutor demo" width="100%" />
       </a>
       <br/><br/>
       <strong>Yomu</strong><br/>
@@ -63,7 +63,7 @@ Every flagship below is deployed on **Google Cloud Run** — click any screensho
     </td>
     <td width="50%" valign="top">
       <a href="https://pixel-paws-639026421453.asia-south1.run.app/">
-        <img src="assets/pixel-paws.jpg" alt="Pixel Paws: Tiny Isles pixel-art island" width="100%" />
+        <img src="assets/pixel-paws.gif" alt="Pixel Paws: Tiny Isles pixel-art island gameplay" width="100%" />
       </a>
       <br/><br/>
       <strong>Pixel Paws: Tiny Isles</strong><br/>
@@ -77,7 +77,7 @@ Every flagship below is deployed on **Google Cloud Run** — click any screensho
   <tr>
     <td width="50%" valign="top">
       <a href="https://assetflow-pyfilhld4a-uc.a.run.app/">
-        <img src="assets/assetflow.jpg" alt="AssetFlow dashboard" width="100%" />
+        <img src="assets/assetflow.gif" alt="AssetFlow dashboard walkthrough" width="100%" />
       </a>
       <br/><br/>
       <strong>AssetFlow</strong><br/>
@@ -123,17 +123,16 @@ Hobbies and pursuits outside pure software engineering—hardware, rocketry, and
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/rocketry-openrocket.png" alt="OpenRocket rocket schematic" width="49%" />
-      <img src="assets/rocketry-gimbal.png" alt="TVC gimbal mount CAD model" width="49%" />
+      <img src="assets/rocketry.gif" alt="OpenRocket schematic, 2-axis TVC gimbal CAD animation, and KiCad flight computer PCB" width="100%" />
       <br/><br/>
       <strong>Model Rocketry &amp; TVC</strong><br/>
-      <sub>OpenRocket airframe &amp; staging simulations, a parametric 2-axis thrust vector control (TVC) gimbal mount in FreeCAD, and a custom KiCad flight computer PCB.</sub>
+      <sub>OpenRocket airframe &amp; staging simulations, a parametric 2-axis Cardan thrust vector control (TVC) gimbal mount animated directly from CadQuery CAD, and a custom ESP32-S3 KiCad flight computer PCB.</sub>
       <br/><br/>
-      <img src="https://img.shields.io/badge/OpenRocket_·_FreeCAD_·_KiCad-C45335?style=flat-square" alt="Rocketry"/>
+      <img src="https://img.shields.io/badge/OpenRocket_·_CadQuery_·_KiCad-C45335?style=flat-square" alt="Rocketry"/>
     </td>
     <td width="50%" valign="top">
       <a href="https://personal-blog-639026421453.us-central1.run.app/">
-        <img src="assets/journal.png" alt="Personal Journal" width="100%" />
+        <img src="assets/journal.gif" alt="Personal Journal walkthrough" width="100%" />
       </a>
       <br/><br/>
       <strong>Personal Journal</strong><br/>
